@@ -1,9 +1,9 @@
 export const generateHexColor = () => {
-    let hexCode = "#"
+  let hexCode = "#";
 
-    while (hexCode.length < 7) {
-        hexCode += (Math.round(Math.random() * 15)).toString(16)
-    }
+  while (hexCode.length < 7) {
+    hexCode += Math.round(Math.random() * 15).toString(16);
+  }
 
-    return hexCode
-}
+  return hexCode;
+};
