@@ -14,7 +14,7 @@ const FRAME_DURATION = 1000 / FPS;
 export const useCanvas = (draw: ICanvasDrawFunction, { predraw, postdraw }: IProps) => {
   const canvasRef = useRef<HTMLCanvasElement>(null);
 
-  // Use a ref to store the latest draw function
+  // Use a ref to store the latest draw functions
   const drawRef = useRef(draw);
   const predrawRef = useRef(predraw);
   const postdrawRef = useRef(postdraw);

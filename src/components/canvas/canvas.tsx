@@ -13,5 +13,9 @@ interface IProps extends React.CanvasHTMLAttributes<HTMLCanvasElement> {
 export const Canvas = ({ draw, click, predraw = _predraw, postdraw = _postdraw, ...rest }: IProps) => {
   const canvasRef = useCanvas(draw, { predraw, postdraw });
 
-  return <canvas className={styles.canvas} ref={canvasRef} {...rest} onClick={click} />;
+  return (
+    <div className={styles.canvasWrapper}>
+      <canvas className={styles.canvas} ref={canvasRef} {...rest} onClick={click} />
+    </div>
+  );
 };

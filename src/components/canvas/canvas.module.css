@@ -1,5 +1,12 @@
-.canvas {
-  width: 100%;
+.canvasWrapper {
   height: 100%;
-  display: block;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.canvas {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
 }
